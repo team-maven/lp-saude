@@ -19,6 +19,8 @@ const messages = {
     "Olá, Dr. Lucas. Gostaria de orientação sobre cobertura de home care pelo plano de saúde.",
   reembolso:
     "Olá, Dr. Lucas. Gostaria de orientação sobre demora na autorização ou reembolso do plano de saúde.",
+  autismo:
+    "Olá, Dr. Lucas. Gostaria de orientação sobre a recusa de terapia ou tratamento para autismo (TEA) pelo plano de saúde.",
   urgencia:
     "Olá, Dr. Lucas. Tenho uma situação de plano de saúde com urgência médica e gostaria de informações sobre o atendimento.",
   advogado:
